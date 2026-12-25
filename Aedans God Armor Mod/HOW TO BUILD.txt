@@ -1,8 +1,0 @@
-1. Install the Java 17 JDK (adoptium.net, "Temurin 17").
-2. Unzip this folder.
-3. Open a terminal inside the unzipped folder.
-   Windows: .\gradlew.bat build
-   Mac/Linux: sh gradlew build
-4. When it says BUILD SUCCESSFUL, open build/libs.
-5. Copy aedans-god-armor-1.0.0.jar (not the "sources" one) into your mods folder.
-Keep Fabric API installed. The first build needs internet and can take several minutes.
